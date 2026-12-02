@@ -5,7 +5,7 @@
 For this task I analyzed Superstore sales data (2014–2017, 9,994 orders) to understand revenue trends, top products, high-value categories and regional performance. I used Microsoft Excel (PivotTables and charts).
 
 ## Dashboard
-![Dashboard](dashboard.png)
+![Dashboard](Dashboard.png)
 
 ## Key Insights
 - Sales grew every year after 2015, reaching about 733K in 2017.
